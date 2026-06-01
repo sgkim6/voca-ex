@@ -1,0 +1,38 @@
+.gradle/
+build/
+out/
+
+# IntelliJ IDEA
+*.iml
+.idea/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.factorypath
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+.env.*
+!.env.example
+*.local
+!application-local.yml
+
+# Logs
+*.log
+logs/
+
+# JVM
+hs_err_pid*
+replay_pid*
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db
+
+src/main/resources/application-secret.yml
